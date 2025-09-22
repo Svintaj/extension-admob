@@ -536,6 +536,10 @@ public class AdMobEx extends Extension
 		{
 			((RewardedAd) ad).setFullScreenContentCallback(wrapper);
 		}
+		else if(ad instanceof RewardedInterstitialAd) 
+		{
+			((RewardedInterstitialAd) ad).setFullScreenContentCallback(wrapper); 
+		} 
 	}
 
 	@SuppressWarnings("unused") /* Called from Haxe */
