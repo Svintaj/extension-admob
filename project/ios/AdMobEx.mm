@@ -805,8 +805,8 @@ namespace admobex {
             [rewarded setFullScreenContentCallback:[[AdmFullScreenContent alloc] initWithCallbacks:callbacks]];
         }
         else if([ad isKindOfClass:[AdmRewardedInterstitial class]]) {
-										  AdmRewardedInterstitial *rewardedInterstitial = (AdmRewardedInterstitial*) ad;
- 							    [rewardedInterstitial setFullScreenContentCallback:[[AdmFullScreenContent alloc] initWithCallbacks:callbacks]];
+			AdmRewardedInterstitial *rewardedInterstitial = (AdmRewardedInterstitial*) ad;
+   			[rewardedInterstitial setFullScreenContentCallback:[[AdmFullScreenContent alloc] initWithCallbacks:callbacks]];
         }
     }
 
